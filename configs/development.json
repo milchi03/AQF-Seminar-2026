@@ -1,0 +1,10 @@
+{
+  "training_start": "2020-08-03",
+  "training_end": "2020-08-28",
+  "evaluation_end": "2020-09-02",
+  "returns": {"lookback_days": 5, "period_days": 3},
+  "return_convention": "price",
+  "include_vix": true,
+  "include_tbill": true,
+  "development": true
+}

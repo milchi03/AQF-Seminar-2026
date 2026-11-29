@@ -1,0 +1,12 @@
+matplotlib
+numpy
+pandas
+pyarrow
+wrds
+torch
+
+# development
+ipykernel
+nbstripout
+pytest
+ruff

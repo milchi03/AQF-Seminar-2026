@@ -1,0 +1,31 @@
+# WRDS data is licensed: never commit raw pulls or derived datasets.
+/data/
+
+# Secrets (WRDS credentials live in ~/.pgpass, everything else in .env)
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# LaTeX build files (paper/)
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+
+# The seminar paper lives on Overleaf; paper/thesis/ is a local clone of that project
+# (its own git repo, pushed to Overleaf, never to GitHub). Setup: README, section "Thesis".
+/paper/thesis/

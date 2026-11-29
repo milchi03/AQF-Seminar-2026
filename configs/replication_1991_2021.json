@@ -1,0 +1,13 @@
+{
+  "training_start": "1991-01-02",
+  "training_end": "2021-01-04",
+  "evaluation_end": "2021-12-31",
+  "include_vix": false,
+  "include_tbill": true,
+  "return_convention": "price",
+  "settle_distributions": true,
+  "carry_missing_prices": true,
+  "hold_parent_splitoffs": true,
+  "carry_market_features": true,
+  "returns": {"impact_cost": false}
+}
